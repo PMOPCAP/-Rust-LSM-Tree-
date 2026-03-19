@@ -1,0 +1,114 @@
+   0.039886200s  INFO prepare_target{force=false package_id=lsmtree v0.1.0 (E:\codes\lsmtree-kv\lsmtree) target="lsmtree"}: cargo::core::compiler::fingerprint: fingerprint error for lsmtree v0.1.0 (E:\codes\lsmtree-kv\lsmtree)/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("lsmtree", ["lib"], "E:\\codes\\lsmtree-kv\\lsmtree\\src\\lib.rs", Edition2021) }
+   0.039921400s  INFO prepare_target{force=false package_id=lsmtree v0.1.0 (E:\codes\lsmtree-kv\lsmtree) target="lsmtree"}: cargo::core::compiler::fingerprint:     err: failed to read `E:\codes\lsmtree-kv\lsmtree\target\debug\.fingerprint\lsmtree-652aadce0b217a46\lib-lsmtree`
+
+Caused by:
+    系统找不到指定的文件。 (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_libgit2_prerelease
+  12: <unknown>
+  13: <unknown>
+  14: <unknown>
+  15: <unknown>
+  16: git_midx_writer_dump
+  17: git_filter_source_repo
+  18: git_midx_writer_dump
+  19: BaseThreadInitThunk
+  20: RtlUserThreadStart
+   0.052360600s  INFO prepare_target{force=false package_id=lsmtree v0.1.0 (E:\codes\lsmtree-kv\lsmtree) target="lsmtree"}: cargo::core::compiler::fingerprint: fingerprint error for lsmtree v0.1.0 (E:\codes\lsmtree-kv\lsmtree)/Check { test: true }/TargetInner { name_inferred: true, ..: lib_target("lsmtree", ["lib"], "E:\\codes\\lsmtree-kv\\lsmtree\\src\\lib.rs", Edition2021) }
+   0.052381000s  INFO prepare_target{force=false package_id=lsmtree v0.1.0 (E:\codes\lsmtree-kv\lsmtree) target="lsmtree"}: cargo::core::compiler::fingerprint:     err: failed to read `E:\codes\lsmtree-kv\lsmtree\target\debug\.fingerprint\lsmtree-39a53710f7e3623d\test-lib-lsmtree`
+
+Caused by:
+    系统找不到指定的文件。 (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_libgit2_prerelease
+  12: <unknown>
+  13: <unknown>
+  14: <unknown>
+  15: <unknown>
+  16: git_midx_writer_dump
+  17: git_filter_source_repo
+  18: git_midx_writer_dump
+  19: BaseThreadInitThunk
+  20: RtlUserThreadStart
+   0.053966000s  INFO prepare_target{force=false package_id=lsmtree v0.1.0 (E:\codes\lsmtree-kv\lsmtree) target="lsmtree"}: cargo::core::compiler::fingerprint: fingerprint error for lsmtree v0.1.0 (E:\codes\lsmtree-kv\lsmtree)/Check { test: false }/TargetInner { name: "lsmtree", doc: true, ..: with_path("E:\\codes\\lsmtree-kv\\lsmtree\\src\\main.rs", Edition2021) }
+   0.053981000s  INFO prepare_target{force=false package_id=lsmtree v0.1.0 (E:\codes\lsmtree-kv\lsmtree) target="lsmtree"}: cargo::core::compiler::fingerprint:     err: failed to read `E:\codes\lsmtree-kv\lsmtree\target\debug\.fingerprint\lsmtree-7367085cbdc57eb0\bin-lsmtree`
+
+Caused by:
+    系统找不到指定的文件。 (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_libgit2_prerelease
+  12: <unknown>
+  13: <unknown>
+  14: <unknown>
+  15: <unknown>
+  16: git_midx_writer_dump
+  17: git_filter_source_repo
+  18: git_midx_writer_dump
+  19: BaseThreadInitThunk
+  20: RtlUserThreadStart
+   0.054283600s  INFO prepare_target{force=false package_id=lsmtree v0.1.0 (E:\codes\lsmtree-kv\lsmtree) target="lsmtree"}: cargo::core::compiler::fingerprint: fingerprint error for lsmtree v0.1.0 (E:\codes\lsmtree-kv\lsmtree)/Check { test: true }/TargetInner { name: "lsmtree", doc: true, ..: with_path("E:\\codes\\lsmtree-kv\\lsmtree\\src\\main.rs", Edition2021) }
+   0.054292900s  INFO prepare_target{force=false package_id=lsmtree v0.1.0 (E:\codes\lsmtree-kv\lsmtree) target="lsmtree"}: cargo::core::compiler::fingerprint:     err: failed to read `E:\codes\lsmtree-kv\lsmtree\target\debug\.fingerprint\lsmtree-18912fc161588e20\test-bin-lsmtree`
+
+Caused by:
+    系统找不到指定的文件。 (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_libgit2_prerelease
+  12: <unknown>
+  13: <unknown>
+  14: <unknown>
+  15: <unknown>
+  16: git_midx_writer_dump
+  17: git_filter_source_repo
+  18: git_midx_writer_dump
+  19: BaseThreadInitThunk
+  20: RtlUserThreadStart
+    Checking lsmtree v0.1.0 (E:\codes\lsmtree-kv\lsmtree)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.43s
